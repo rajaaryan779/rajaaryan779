@@ -26,15 +26,15 @@
 
 ## &gt;_ Highlights
 
-```ansi
-[0;32m◆[0m  Signature  : I make LLMs refuse rather than fabricate (grounded generation + hallucination guards)
-[0;32m◆[0m  Regent     : an AI operating team of 16 department agents, governed by a policy engine in code (315 commits / 5 days)
-[0;31m◆[0m  Alianza    : 185 findings (IDOR, mass-assignment) across a 39-module SaaS; 4 vulns reproduced as fail-first tests
-[0;32m◆[0m  Pixii.ai   : Founding Engineer Shortlist, Top 25 Globally (2026)
-[0;32m◆[0m  Jenna      : 17x latency drop, ~1,950ms to ~115ms via a deterministic fast-path
-[0;31m◆[0m  MEE        : multi-tenant SaaS, Postgres Row-Level Security across 8 tables
-[0;32m◆[0m  Award      : 2nd Prize, PCU InnovateX 2025, Engineers' Day (CSE Dept.)
-[0;32m◆[0m  Education  : B.Tech CSE (AI & ML), Pimpri Chinchwad University, 2027
+```yaml
+Signature : I make LLMs refuse rather than fabricate (grounded generation + hallucination guards)
+Regent    : an AI operating team of 16 department agents, governed by a policy engine in code (315 commits / 5 days)
+Alianza   : 185 security findings (IDOR, mass-assignment) across a 39-module SaaS; 4 reproduced as fail-first tests
+Pixii.ai  : Founding Engineer Shortlist, Top 25 Globally (2026)
+Jenna     : 17x latency drop, ~1,950ms to ~115ms via a deterministic fast-path
+MEE       : multi-tenant SaaS, Postgres Row-Level Security across 8 tables
+Award     : 2nd Prize, PCU InnovateX 2025, Engineers' Day (CSE Dept.)
+Education : B.Tech CSE (AI & ML), Pimpri Chinchwad University, 2027
 ```
 
 ---
