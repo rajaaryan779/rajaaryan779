@@ -1,69 +1,69 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Aarya%20Vaidya&fontSize=52&fontColor=fff&animation=twinkling&fontAlignY=38&desc=AI%2FML%20Engineer%20%7C%20Application%20%26%20AI%20Security&descAlignY=58&descSize=20" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,60:16213a,100:22c55e&height=220&section=header&text=Aarya%20Vaidya&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20Engineer%20%7C%20Application%20%26%20AI%20Security&descAlignY=58&descSize=20&descColor=22c55e" width="100%"/>
 
 ### I build production LLM systems that refuse rather than fabricate, then audit them like an attacker.
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=800&color=6E57F7&center=true&vCenter=true&width=820&lines=I+make+LLMs+refuse+rather+than+fabricate%2C+not+guess;185+findings+in+a+39-module+SaaS+audit+(IDOR%2C+mass-assignment);%F0%9F%8F%86+Pixii.ai+Founding+Engineer+Shortlist%3A+Top+25+Globally;Regent%3A+16+AI+agents+governed+in+code%2C+315+commits+in+5+days;17x+latency+drop+on+Jenna%3A+1%2C950ms+to+115ms;LangGraph+%C2%B7+FAISS+%C2%B7+Groq+%C2%B7+FastAPI+%C2%B7+Next.js+%C2%B7+NestJS)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2500&pause=800&color=22C55E&center=true&vCenter=true&width=820&lines=I+make+LLMs+refuse+rather+than+fabricate%2C+not+guess;185+findings+in+a+39-module+SaaS+audit+(IDOR%2C+mass-assignment);Pixii.ai+Founding+Engineer+Shortlist%3A+Top+25+Globally;Regent%3A+16+AI+agents+governed+in+code%2C+315+commits+in+5+days;17x+latency+drop+on+Jenna%3A+1%2C950ms+to+115ms;LangGraph+%C2%B7+FAISS+%C2%B7+Groq+%C2%B7+FastAPI+%C2%B7+Next.js+%C2%B7+NestJS)](https://git.io/typing-svg)
 
 <br/>
 
-![Projects](https://img.shields.io/badge/Projects-16-6E57F7?style=flat-square)
-![Internships](https://img.shields.io/badge/Internships-4-6E57F7?style=flat-square)
-![Audit Findings](https://img.shields.io/badge/Audit%20Findings-185-C62828?style=flat-square)
-![Pixii.ai](https://img.shields.io/badge/Pixii.ai-Top%2025%20Globally-F5A623?style=flat-square)
-![Latency](https://img.shields.io/badge/Jenna%20latency-17x%20faster-2EA043?style=flat-square)
+![Projects](https://img.shields.io/badge/Projects-16-22C55E?style=flat-square&labelColor=0d1117)
+![Internships](https://img.shields.io/badge/Internships-4-22C55E?style=flat-square&labelColor=0d1117)
+![Audit Findings](https://img.shields.io/badge/Security%20Findings-185-EF4444?style=flat-square&labelColor=0d1117)
+![Pixii.ai](https://img.shields.io/badge/Pixii.ai-Top%2025%20Globally-22C55E?style=flat-square&labelColor=0d1117)
+![Latency](https://img.shields.io/badge/Jenna%20latency-17x%20faster-22C55E?style=flat-square&labelColor=0d1117)
 
 <br/>
 
-[![Open to Work](https://img.shields.io/badge/Open%20to-AI%2FML%20%7C%20AI%20Security%20%7C%20AppSec-brightgreen?style=for-the-badge&logo=briefcase&logoColor=white)](#connect)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Live-6E57F7?style=for-the-badge&logo=vercel&logoColor=white)](https://aarya-portfolio-kohl.vercel.app)
-<img src="https://komarev.com/ghpvc/?username=rajaaryan779&label=Profile%20Views&color=6E57F7&style=for-the-badge" alt="Profile Views"/>
+[![Open to Work](https://img.shields.io/badge/Open%20to-AI%2FML%20%7C%20AI%20Security%20%7C%20AppSec-22C55E?style=for-the-badge&logo=briefcase&logoColor=0d1117&labelColor=0d1117)](#-connect)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live-0d1117?style=for-the-badge&logo=vercel&logoColor=22C55E&labelColor=0d1117)](https://aarya-portfolio-kohl.vercel.app)
+<img src="https://komarev.com/ghpvc/?username=rajaaryan779&label=Profile%20Views&color=22c55e&style=for-the-badge" alt="Profile Views"/>
 
 </div>
 
 ---
 
-## 🔥 Highlights
+## &gt;_ Highlights
 
-```
-🎯  Signature: I make LLMs refuse rather than fabricate, with grounded generation + hallucination guards
-🏛️  Regent: an AI operating team of 16 department agents, governed by a policy engine in code (315 commits in 5 days)
-🔐  Alianza audit: 185 findings (IDOR, mass-assignment) across a 39-module SaaS; 4 vulns reproduced as fail-first tests
-🏆  Pixii.ai Founding Engineer Shortlist: Top 25 Globally (2026)
-⚡  17x latency drop on Jenna: ~1,950ms to ~115ms via a deterministic chat fast-path
-🔒  Multi-tenant SaaS (MEE): Postgres Row-Level Security across 8 tables
-🥈  2nd Prize, PCU InnovateX 2025, Engineers' Day (CSE Dept.)
-🎓  B.Tech CSE (AI & ML), Pimpri Chinchwad University, 2027
+```ansi
+[0;32m◆[0m  Signature  : I make LLMs refuse rather than fabricate (grounded generation + hallucination guards)
+[0;32m◆[0m  Regent     : an AI operating team of 16 department agents, governed by a policy engine in code (315 commits / 5 days)
+[0;31m◆[0m  Alianza    : 185 findings (IDOR, mass-assignment) across a 39-module SaaS; 4 vulns reproduced as fail-first tests
+[0;32m◆[0m  Pixii.ai   : Founding Engineer Shortlist, Top 25 Globally (2026)
+[0;32m◆[0m  Jenna      : 17x latency drop, ~1,950ms to ~115ms via a deterministic fast-path
+[0;31m◆[0m  MEE        : multi-tenant SaaS, Postgres Row-Level Security across 8 tables
+[0;32m◆[0m  Award      : 2nd Prize, PCU InnovateX 2025, Engineers' Day (CSE Dept.)
+[0;32m◆[0m  Education  : B.Tech CSE (AI & ML), Pimpri Chinchwad University, 2027
 ```
 
 ---
 
-## 🚧 What I'm Building Right Now
+## &gt;_ Building Right Now
 
 <div align="center">
 
 | | Project | Status |
 |---|---|---|
-| 🏛️ | **[Regent](https://www.linkedin.com/feed/update/urn:li:activity:7532143082004312064/)** : an AI operating team for a startup. An AI CEO plans objectives into tasks for 12 department agents; every action passes a policy engine that allows, blocks or holds it for human approval. | `Active` |
-| 🛎️ | **SEVA** : a local-services marketplace. Find or register providers by category and area, with a pay-to-unlock contact flow. PWA + Android (Capacitor) on a zero-dependency Node backend. | `In Progress` |
-| 🔐 | **Cybersecurity** : building offensive-security depth. Linux, networking, Wi-Fi & web exploitation (OverTheWire, Kali Linux), working toward CEH. | `Learning` |
+| <img src="https://img.shields.io/badge/-1E293B?style=flat-square" height="18"/> | **[Regent](https://www.linkedin.com/feed/update/urn:li:activity:7532143082004312064/)** &nbsp;:&nbsp; an AI operating team for a startup. An AI CEO plans objectives into tasks for 12 department agents; every action passes a policy engine that allows, blocks or holds it for human approval. | ![Active](https://img.shields.io/badge/Active-22C55E?style=flat-square&labelColor=0d1117) |
+| <img src="https://img.shields.io/badge/-1E293B?style=flat-square" height="18"/> | **SEVA** &nbsp;:&nbsp; a local-services marketplace. Find or register providers by category and area, with a pay-to-unlock contact flow. PWA + Android (Capacitor) on a zero-dependency Node backend. | ![In Progress](https://img.shields.io/badge/In%20Progress-F59E0B?style=flat-square&labelColor=0d1117) |
+| <img src="https://img.shields.io/badge/-1E293B?style=flat-square" height="18"/> | **Cybersecurity** &nbsp;:&nbsp; building offensive-security depth. Linux, networking, Wi-Fi & web exploitation (OverTheWire, Kali Linux), working toward CEH. | ![Learning](https://img.shields.io/badge/Learning-38BDF8?style=flat-square&labelColor=0d1117) |
 
 </div>
 
-> Next.js 16 · Supabase RLS · Vercel Workflow · Claude · Capacitor · Node.js · Kali Linux · Burp Suite
+> `Next.js 16` · `Supabase RLS` · `Vercel Workflow` · `Claude` · `Capacitor` · `Node.js` · `Kali Linux` · `Burp Suite`
 >
 > *A through-line across my work: LLM systems grounded in real data and hardened against abuse, so they cite sources, refuse rather than hallucinate, and enforce isolation in code rather than hope.*
 
 ---
 
-## 💼 Experience
+## &gt;_ Experience
 
 <table>
 <tr>
 <td colspan="2">
 
-### 🏢 OyeLabs Technologies · AI Engineering Intern `2026 - Present`
+### OyeLabs Technologies · AI Engineering Intern `2026 - Present`
 Shipping production LLM systems end to end. **Jenna** (AI financial coaching): a deterministic fast-path (**17x p50 latency drop**) plus a **fabrication guard** that grounds every dollar figure against real transaction data. **WhatsCRM**: OpenAI-embeddings ingestion into Supabase pgvector for semantic reply suggestions. **MEE**: a multi-tenant B2B outreach SaaS secured by Postgres Row-Level Security. **Ultron**: multi-agent mission control with human-approved plans.
 
 </td>
@@ -71,7 +71,7 @@ Shipping production LLM systems end to end. **Jenna** (AI financial coaching): a
 <tr>
 <td colspan="2">
 
-### 🧪 Elevate Labs · AI Intern `2025`
+### Elevate Labs · AI Intern `2025`
 Built an LSTM stock-forecasting pipeline (TensorFlow/Keras) with engineered features and a backtesting harness that beat a linear baseline.
 
 </td>
@@ -80,7 +80,7 @@ Built an LSTM stock-forecasting pipeline (TensorFlow/Keras) with engineered feat
 
 ---
 
-## 🛠️ Projects
+## &gt;_ Projects
 
 <table>
 <tr>
@@ -229,87 +229,87 @@ In-browser AI virtual try-on: real-time 3D body segmentation and clothes overlay
 
 ---
 
-## ⚙️ Tech Stack
+## &gt;_ Tech Stack
 
 **AI / Agents / LLMs**
 
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=google&logoColor=white)
-![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge&logo=meta&logoColor=white)
-![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=for-the-badge&logoColor=white)
-![Amazon Bedrock](https://img.shields.io/badge/Amazon%20Bedrock-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=22C55E)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logoColor=22C55E)
+![Claude](https://img.shields.io/badge/Claude-0d1117?style=for-the-badge&logo=anthropic&logoColor=D97757)
+![Groq](https://img.shields.io/badge/Groq-0d1117?style=for-the-badge&logoColor=F55036)
+![Gemini](https://img.shields.io/badge/Gemini-0d1117?style=for-the-badge&logo=googlegemini&logoColor=8E75B2)
+![FAISS](https://img.shields.io/badge/FAISS-0d1117?style=for-the-badge&logo=meta&logoColor=0467DF)
+![Pinecone](https://img.shields.io/badge/Pinecone-0d1117?style=for-the-badge&logoColor=white)
+![Amazon Bedrock](https://img.shields.io/badge/Bedrock-0d1117?style=for-the-badge&logo=amazonaws&logoColor=FF9900)
 
 **Security**
 
-![App Security](https://img.shields.io/badge/Application%20Security-C62828?style=for-the-badge&logo=hackthebox&logoColor=white)
-![Row-Level Security](https://img.shields.io/badge/Postgres%20RLS-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
-![OWASP](https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![App Security](https://img.shields.io/badge/Application%20Security-0d1117?style=for-the-badge&logo=hackthebox&logoColor=EF4444)
+![Row-Level Security](https://img.shields.io/badge/Postgres%20RLS-0d1117?style=for-the-badge&logo=postgresql&logoColor=38BDF8)
+![Burp Suite](https://img.shields.io/badge/Burp%20Suite-0d1117?style=for-the-badge&logo=burpsuite&logoColor=FF6633)
+![OWASP](https://img.shields.io/badge/OWASP-0d1117?style=for-the-badge&logo=owasp&logoColor=white)
+![Kali Linux](https://img.shields.io/badge/Kali%20Linux-0d1117?style=for-the-badge&logo=kalilinux&logoColor=white)
 
 **Backend**
 
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-0d1117?style=for-the-badge&logo=fastapi&logoColor=22C55E)
+![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=FFD43B)
+![NestJS](https://img.shields.io/badge/NestJS-0d1117?style=for-the-badge&logo=nestjs&logoColor=E0234E)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=38BDF8)
+![Node.js](https://img.shields.io/badge/Node.js-0d1117?style=for-the-badge&logo=nodedotjs&logoColor=339933)
 
 **Frontend & Mobile**
 
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-0d1117?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-0d1117?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=3178C6)
+![Kotlin](https://img.shields.io/badge/Kotlin-0d1117?style=for-the-badge&logo=kotlin&logoColor=7F52FF)
+![Three.js](https://img.shields.io/badge/Three.js-0d1117?style=for-the-badge&logo=threedotjs&logoColor=white)
 
 **Automation & Infra**
 
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-0d1117?style=for-the-badge&logo=n8n&logoColor=EA4B71)
+![Supabase](https://img.shields.io/badge/Supabase-0d1117?style=for-the-badge&logo=supabase&logoColor=3FCF8E)
+![Docker](https://img.shields.io/badge/Docker-0d1117?style=for-the-badge&logo=docker&logoColor=2496ED)
+![Vercel](https://img.shields.io/badge/Vercel-0d1117?style=for-the-badge&logo=vercel&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-0d1117?style=for-the-badge&logo=amazonaws&logoColor=FF9900)
 
 ---
 
-## 📊 GitHub Stats
+## &gt;_ GitHub Stats
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=rajaaryan779&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&rank_icon=github"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajaaryan779&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=rajaaryan779&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&rank_icon=github&title_color=22c55e&icon_color=22c55e&text_color=c9d1d9&bg_color=0d1117"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajaaryan779&layout=compact&hide_border=true&langs_count=8&title_color=22c55e&text_color=c9d1d9&bg_color=0d1117"/>
 
 </div>
 
 <div align="center">
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=rajaaryan779&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com?user=rajaaryan779&hide_border=true&date_format=j%20M%5B%20Y%5D&background=0d1117&border=1e293b&stroke=1e293b&ring=22c55e&fire=22c55e&currStreakNum=f8fafc&sideNums=c9d1d9&currStreakLabel=22c55e&sideLabels=c9d1d9&dates=8b949e)](https://git.io/streak-stats)
 
 </div>
 
 <div align="center">
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=rajaaryan779&theme=tokyonight&no-frame=true&row=1&column=7&margin-w=4)](https://github.com/ryo-ma/github-profile-trophy)
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=rajaaryan779&theme=tokyo-night&hide_border=true&area=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![trophy](https://github-profile-trophy.vercel.app/?username=rajaaryan779&theme=matrix&no-frame=true&no-bg=true&row=1&column=7&margin-w=4)](https://github.com/ryo-ma/github-profile-trophy)
 
 </div>
 
 ---
 
-## 🐍 Contribution Snake
+## &gt;_ Contribution Activity
+
+<div align="center">
+
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=rajaaryan779&hide_border=true&area=true&bg_color=0d1117&color=22c55e&line=22c55e&point=f8fafc&area_color=22c55e&title_color=22c55e)](https://github.com/ashutosh00710/github-readme-activity-graph)
+
+</div>
+
+---
+
+## &gt;_ Contribution Snake
 
 <div align="center">
 
@@ -323,16 +323,16 @@ In-browser AI virtual try-on: real-time 3D body segmentation and clothes overlay
 
 ---
 
-## 🤝 Connect
+## &gt;_ Connect
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-6E57F7?style=for-the-badge&logo=vercel&logoColor=white)](https://aarya-portfolio-kohl.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aarya-vaidya-013227211/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aaryasharadvaidya.10@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=22C55E&labelColor=0d1117)](https://aarya-portfolio-kohl.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2&labelColor=0d1117)](https://www.linkedin.com/in/aarya-vaidya-013227211/)
+[![Gmail](https://img.shields.io/badge/Gmail-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335&labelColor=0d1117)](mailto:aaryasharadvaidya.10@gmail.com)
 
 </div>
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22c55e,40:16213a,100:0f172a&height=120&section=footer" width="100%"/>
 </div>
