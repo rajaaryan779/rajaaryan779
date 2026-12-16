@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 268" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbbf24" stop-opacity=".18"/><stop offset=".65" stop-color="#fbbf24" stop-opacity="0"/></linearGradient></defs>
+<rect x="1" y="1" width="638" height="266" rx="18" fill="#0d1117"/>
+<rect x="1" y="1" width="638" height="266" rx="18" fill="url(#g)" stroke="#fbbf24" stroke-opacity=".55" stroke-width="2"/>
+<text x="28" y="52" font-size="32" font-weight="800" fill="#f0f6fc">Market Expansion Engine</text>
+<text x="28" y="78" font-size="15" font-weight="700" fill="#fbbf24" letter-spacing="1">OYELABS · B2B OUTREACH SAAS</text>
+<text x="28" y="116" font-size="20" fill="#c9d1d9">Multi-tenant, with a 5-stage pipeline from</text>
+<text x="28" y="144" font-size="20" fill="#c9d1d9">scraping to LLM outreach and tracking.</text>
+<rect x="28" y="172" width="184" height="32" rx="16" fill="#fbbf24" fill-opacity=".18" stroke="#fbbf24" stroke-opacity=".8"/><text x="120" y="193" text-anchor="middle" font-size="16" font-weight="700" fill="#fbbf24">RLS on all 8 tables</text><rect x="28" y="214" width="76" height="32" rx="16" fill="#161b22" stroke="#30363d"/><text x="66" y="235" text-anchor="middle" font-size="15" fill="#c9d1d9">Next.js</text><rect x="112" y="214" width="99" height="32" rx="16" fill="#161b22" stroke="#30363d"/><text x="161" y="235" text-anchor="middle" font-size="15" fill="#c9d1d9">Supabase</text><rect x="218" y="214" width="53" height="32" rx="16" fill="#161b22" stroke="#30363d"/><text x="245" y="235" text-anchor="middle" font-size="15" fill="#c9d1d9">n8n</text><rect x="280" y="214" width="62" height="32" rx="16" fill="#161b22" stroke="#30363d"/><text x="311" y="235" text-anchor="middle" font-size="15" fill="#c9d1d9">Groq</text>
+</svg>

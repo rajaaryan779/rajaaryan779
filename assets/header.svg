@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 290" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+<defs><linearGradient id="brand" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a78bfa"/><stop offset=".5" stop-color="#22d3ee"/><stop offset="1" stop-color="#34d399"/></linearGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#111827"/></linearGradient>
+<radialGradient id="b1"><stop offset="0" stop-color="#8b5cf6" stop-opacity=".55"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
+<radialGradient id="b2"><stop offset="0" stop-color="#06b6d4" stop-opacity=".45"/><stop offset="1" stop-color="#06b6d4" stop-opacity="0"/></radialGradient>
+<radialGradient id="b3"><stop offset="0" stop-color="#10b981" stop-opacity=".35"/><stop offset="1" stop-color="#10b981" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#ffffff" opacity=".08"/></pattern>
+<clipPath id="r"><rect width="640" height="290" rx="20"/></clipPath>
+</defs>
+<style>
+.f1{animation:m1 14s ease-in-out infinite alternate}.f2{animation:m2 18s ease-in-out infinite alternate}.f3{animation:m3 16s ease-in-out infinite alternate}
+@keyframes m1{to{transform:translate(90px,30px)}}@keyframes m2{to{transform:translate(-100px,-20px)}}@keyframes m3{to{transform:translate(50px,-40px)}}
+.dot{animation:p 2s ease-in-out infinite}@keyframes p{50%{opacity:.3}}
+</style>
+<g clip-path="url(#r)">
+<rect width="640" height="290" fill="url(#bg)"/>
+<circle class="f1" cx="90" cy="60" r="200" fill="url(#b1)"/>
+<circle class="f2" cx="560" cy="90" r="210" fill="url(#b2)"/>
+<circle class="f3" cx="340" cy="330" r="190" fill="url(#b3)"/>
+<rect width="640" height="290" fill="url(#dots)"/>
+</g>
+<rect x="1" y="1" width="638" height="288" rx="19" fill="none" stroke="url(#brand)" stroke-opacity=".7" stroke-width="2"/>
+<text x="320" y="62" text-anchor="middle" font-family="SFMono-Regular,Consolas,Menlo,monospace" font-size="16" fill="#94a3b8" letter-spacing="4">HI, I'M</text>
+<text x="320" y="124" text-anchor="middle" font-size="56" font-weight="800" fill="url(#brand)">Aarya Vaidya</text>
+<text x="320" y="164" text-anchor="middle" font-size="24" font-weight="700" fill="#f1f5f9">AI/ML Engineer</text>
+<text x="320" y="196" text-anchor="middle" font-size="22" fill="#cbd5e1">LLM systems · AI agents · AppSec</text>
+<g font-size="17" font-weight="600"><rect x="78" y="222" width="187" height="38" rx="19" fill="#34d399" fill-opacity=".14" stroke="#34d399" stroke-opacity=".6"/><circle class="dot" cx="98" cy="241" r="5" fill="#34d399"/><text x="179" y="247" text-anchor="middle" fill="#6ee7b7">Open to AI roles</text><rect x="275" y="222" width="146" height="38" rx="19" fill="#a78bfa" fill-opacity=".14" stroke="#a78bfa" stroke-opacity=".6"/><text x="349" y="247" text-anchor="middle" fill="#c4b5fd">Can join now</text><rect x="432" y="222" width="130" height="38" rx="19" fill="#22d3ee" fill-opacity=".14" stroke="#22d3ee" stroke-opacity=".6"/><text x="497" y="247" text-anchor="middle" fill="#67e8f9">Pune, India</text></g>
+</svg>

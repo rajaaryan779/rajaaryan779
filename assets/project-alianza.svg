@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 268" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f472b6" stop-opacity=".18"/><stop offset=".65" stop-color="#f472b6" stop-opacity="0"/></linearGradient></defs>
+<rect x="1" y="1" width="638" height="266" rx="18" fill="#0d1117"/>
+<rect x="1" y="1" width="638" height="266" rx="18" fill="url(#g)" stroke="#f472b6" stroke-opacity=".55" stroke-width="2"/>
+<text x="28" y="52" font-size="32" font-weight="800" fill="#f0f6fc">Alianza Audit</text>
+<text x="28" y="78" font-size="15" font-weight="700" fill="#f472b6" letter-spacing="1">SECURITY AUDIT · 39-MODULE SAAS</text>
+<text x="28" y="116" font-size="20" fill="#c9d1d9">IDOR and mass assignment, plus a QA agent</text>
+<text x="28" y="144" font-size="20" fill="#c9d1d9">that writes tests against the real app.</text>
+<rect x="28" y="172" width="216" height="32" rx="16" fill="#f472b6" fill-opacity=".18" stroke="#f472b6" stroke-opacity=".8"/><text x="136" y="193" text-anchor="middle" font-size="16" font-weight="700" fill="#f472b6">185 findings · 4 critical</text><rect x="28" y="214" width="78" height="32" rx="16" fill="#161b22" stroke="#30363d"/><text x="67" y="235" text-anchor="middle" font-size="15" fill="#c9d1d9">NestJS</text><rect x="114" y="214" width="114" height="32" rx="16" fill="#161b22" stroke="#30363d"/><text x="171" y="235" text-anchor="middle" font-size="15" fill="#c9d1d9">PostgreSQL</text><rect x="236" y="214" width="56" height="32" rx="16" fill="#161b22" stroke="#30363d"/><text x="264" y="235" text-anchor="middle" font-size="15" fill="#c9d1d9">Jest</text><rect x="300" y="214" width="95" height="32" rx="16" fill="#161b22" stroke="#30363d"/><text x="348" y="235" text-anchor="middle" font-size="15" fill="#c9d1d9">Supertest</text>
+</svg>
