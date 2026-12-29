@@ -26,7 +26,7 @@ Final-year B.Tech (AI/ML) student in Pune, fresh from an AI Automation internshi
 
 <img src="assets/project-seva.svg" width="640" alt="Seva: Android app for local services in English, Hindi and Marathi with 489 automated tests">
 
-<a href="https://github.com/rajaaryan779/MEE"><img src="assets/project-mee.svg" width="640" alt="Market Expansion Engine at OyeLabs: multi-tenant B2B outreach SaaS with Row-Level Security on all 8 tables"></a>
+<img src="assets/project-mee.svg" width="640" alt="Market Expansion Engine: I built the security layer of a colleague's multi-tenant B2B outreach SaaS, with Row-Level Security on all 8 tables">
 
 **More:** [Ai Office](https://ai-office.web.app) · Ultron · [AEO Diagnostic](https://github.com/rajaaryan779/aeo-diagnostic) · [AutoStream Agent](https://github.com/rajaaryan779/autostream_agent) · [n8n workflows](https://github.com/rajaaryan779/n8n-workflows) · [DreamHome](https://github.com/rajaaryan779/Real-Estate-software)
 
